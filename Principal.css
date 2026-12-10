@@ -1,0 +1,218 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: green;
+    color: white;
+    overflow-x: hidden;
+}
+
+body.pagina-principal {
+    background-color: green;
+}
+
+
+.navbar {
+    background-color: rgba(0, 0, 0, 0.88);
+    padding: 12px 20px;
+    border-bottom: 2px solid #2e7d32;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-lista {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-lista a {
+    display: inline-block;
+    text-decoration: none;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.nav-lista a:hover,
+.nav-lista a.ativo {
+    background-color: #2e7d32;
+    color: #ffeb3b;
+}
+
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px 16px 40px;
+}
+
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: clamp(1.6rem, 4vw, 2.5rem);
+    text-align: center;
+    margin: 16px 0 14px;
+}
+
+h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: clamp(1.1rem, 2.5vw, 1.45rem);
+    text-align: center;
+    margin: 24px 0 16px;
+    color: #ffeb3b;
+}
+
+.subtitulo {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: clamp(1rem, 2.2vw, 1.2rem);
+    line-height: 1.65;
+    text-align: justify;
+    background-color: rgba(0, 0, 0, 0.45);
+    padding: 16px 20px;
+    border-radius: 10px;
+    border-left: 4px solid #ffeb3b;
+    margin: 0 0 24px;
+}
+
+.bloco-topico {
+    background-color: rgba(0, 0, 0, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 18px;
+}
+
+.bloco-topico h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: clamp(1.1rem, 2.4vw, 1.35rem);
+    color: #ffeb3b;
+    margin: 0 0 10px;
+}
+
+.bloco-topico p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.65;
+    margin: 0 0 10px;
+    text-align: justify;
+}
+
+ul {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0 22px;
+    line-height: 1.6;
+}
+
+li {
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 6px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.35);
+    margin: 24px 0;
+}
+
+table {
+    width: 100%;
+    min-width: 520px;
+    border-collapse: collapse;
+    background-color: white;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+th {
+    background-color: darkgreen;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 10px;
+    }
+
+    .nav-lista {
+        gap: 6px;
+    }
+
+    .nav-lista a {
+        font-size: 12px;
+        padding: 5px 9px;
+    }
+
+    .container {
+        padding: 14px 12px 30px;
+    }
+
+    .subtitulo,
+    .bloco-topico {
+        padding: 14px 16px;
+    }
+
+    .subtitulo,
+    .bloco-topico p {
+        text-align: left;
+        font-size: 0.95rem;
+    }
+
+    th, td {
+        padding: 8px 6px;
+        font-size: 13px;
+    }
+}
+
+.navbar {
+    border-bottom: 2px solid #1b5e20;
+}
+
+.nav-lista a:hover,
+.nav-lista a.ativo {
+    background-color: #1b5e20;
+    color: #ffeb3b;
+}
+
+.subtitulo {
+    border-left: 4px solid #ffeb3b;
+}
+/* Rodapé padronizado das páginas de goleiros */
+.rodape-goleiro,
+footer {
+    text-align: center;
+    padding: 18px 14px;
+    margin-top: 28px;
+    background-color: rgba(0, 0, 0, 0.72);
+    border-top: 1px solid rgba(255, 255, 255, 0.16);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: #ffffff;
+}
+
+@media (max-width: 768px) {
+    .rodape-goleiro,
+    footer {
+        padding: 14px 12px;
+        font-size: 13px;
+    }
+}
